@@ -4,6 +4,8 @@
 
 I build test automation frameworks and the CI pipelines that run them. I have 8+ years in QA/SDET across UI, API and pipeline automation, and I currently lead automation work and mentor a team of seven engineers.
 
+**Open to Lead / Staff SDET roles.** Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/avishekjha-sdet/) or by email.
+
 ## Tech stack
 
 - **Language:** Java
@@ -20,4 +22,5 @@ I build test automation frameworks and the CI pipelines that run them. I have 8+
 
 ## Contact
 
-📧 avishek.av.jha@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/avishekjha-sdet/)
+- 📧 avishek.av.jha@gmail.com
