@@ -23,4 +23,5 @@ I build test automation frameworks and the CI pipelines that run them. I have 8+
 ## Contact
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/avishekjha-sdet/)
+- 📄 [Resume (PDF)](https://github.com/AI-NextGen-design/AI-NextGen-design/blob/main/Avishek-Kumar-Jha-Resume.pdf)
 - 📧 avishek.av.jha@gmail.com
