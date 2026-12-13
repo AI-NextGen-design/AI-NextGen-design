@@ -1,16 +1,23 @@
-## Hi there 👋
+# Avishek Kumar Jha
 
-<!--
-**AI-NextGen-design/AI-NextGen-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Lead SDET / Automation QA Engineer** · Bangalore, India
 
-Here are some ideas to get you started:
+I build test automation frameworks and the CI pipelines that run them. I have 8+ years in QA/SDET across UI, API and pipeline automation, and I currently lead automation work and mentor a team of seven engineers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+
+- **Language:** Java
+- **UI automation:** Playwright, Selenium
+- **API testing:** REST Assured
+- **Test runners & BDD:** TestNG, Cucumber
+- **Reporting:** Allure
+- **CI/CD:** Azure Pipelines, GitLab CI, Jenkins
+
+## Featured projects
+
+- **[playwright_framework](https://github.com/AI-NextGen-design/playwright_framework)**: Playwright + Java BDD framework with Cucumber, TestNG, parallel scenario execution, Allure reports with failure screenshots and video, and Azure Pipelines CI.
+- **[auth-api-service](https://github.com/AI-NextGen-design/auth-api-service)**: Spring Boot + JWT authentication service (Java 17, Spring Security, PostgreSQL).
+
+## Contact
+
+📧 avishek.av.jha@gmail.com
